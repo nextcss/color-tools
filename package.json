@@ -61,20 +61,19 @@
     "coverage": "jest --collect-coverage",
     "coverage:open": "(start ./coverage/lcov-report/index.html || open ./coverage/lcov-report/index.html || xdg-open ./coverage/lcov-report/index.html)"
   },
-  "dependencies": {},
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "benny": "^3.7.1",
-    "esbuild": "^0.28.1",
-    "jest": "^30.4.2",
+    "esbuild": "^0.28.2",
+    "jest": "^30.5.2",
     "jest-esbuild": "^0.4.0"
   },
   "overrides": {
-    "picomatch": "^4.0.4",
-    "minimatch": "^10.2.5"
+    "minimatch": "^11.0.1",
+    "picomatch": "^4.0.7"
   },
   "resolutions": {
-    "picomatch": "^4.0.4",
-    "minimatch": "^10.2.5"
+    "minimatch": "^11.0.11",
+    "picomatch": "^4.0.7"
   }
 }
